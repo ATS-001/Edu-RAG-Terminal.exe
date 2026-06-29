@@ -3,7 +3,7 @@
 
 An efficient, modular Retrieval-Augmented Generation (RAG) dashboard designed to parse dense PDF documents, index text segments into a local vector storage unit, and generate contextual study summaries and interactive evaluation quizzes seamlessly.
 
-🚀 **Live Demo:** [Launch App on Streamlit Community Cloud](https://YOUR-APP-URL.streamlit.app/) 
+🚀 **Live Demo:** [Launch App on Streamlit Community Cloud](https://edu-rag-terminalexe-ats001.streamlit.app/) 
 
 ---
 
