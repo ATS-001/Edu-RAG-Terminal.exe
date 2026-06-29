@@ -1,0 +1,6 @@
+__pycache__/
+.streamlit/
+vectorstore/
+venv/
+data/
+.env
