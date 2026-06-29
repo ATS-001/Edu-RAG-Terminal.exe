@@ -31,7 +31,7 @@ def render_hotkeys():
     with col2:
         with st.expander("🛠️ Credits Registry", expanded=False):
             st.write("**Creator / Engineer:** Aaron Thalakkottor Sooraj")
-            st.link_button("📂 ER_T Repo", url="https://github.com")
+            st.link_button("📂 ER_T Repo", url="https://github.com/ATS-001/Edu-RAG-Terminal.exe")
             st.write("**Project Baseline:** Day 3 of Projectathon conducted by μLearn LBSITW, AI x DS (26th June 2026)")
             st.write("**Presented By:** Darshana D Devi, AI & ML IG LEAD, µLearn LBSITW")
 
