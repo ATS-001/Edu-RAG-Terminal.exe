@@ -1,6 +1,20 @@
 import streamlit as st
 
 def render_header():
+    # Inject CSS to completely hide the top utility navigation / decoration bar
+    st.markdown(
+        """
+        <style>
+            #MainMenu {visibility: hidden;}
+            header {visibility: hidden;}
+            .stAppDeployButton {display: none;}
+            /* Reduces empty spacing left behind by the hidden header */
+            .block-container {padding-top: 2rem;} 
+        </style>
+        """,
+        unsafe_allow_html=True
+    )
+    
     st.title("📟 EduRAG Terminal Dashboard")
     st.caption("Universal Document Parsing & Evaluation Engine")
     st.divider()
