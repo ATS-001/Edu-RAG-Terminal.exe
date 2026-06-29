@@ -39,6 +39,7 @@ An efficient, modular Retrieval-Augmented Generation (RAG) dashboard designed to
 If you want to run this application locally on your machine, follow these steps:
 
 ### 1. Clone the Repository
+
 ```bash
 git clone [https://github.com/ats-001/Educational-RAG-App.git](https://github.com/ats-001/Educational-RAG-App.git)
 cd Educational-RAG-App
@@ -46,17 +47,20 @@ cd Educational-RAG-App
 
 ### 2. Install System Dependencies
 Ensure you have Python installed, then run the pip installation wrapper:
+
 ```
 pip install -r requirements.txt
 ```
 
 ### 3. Configure Local Environment Secrets
 Create a hidden file named .env in the root folder of your project to store local session variables securely:
+
 ```
 GROQ_API_KEY = "your_actual_groq_api_key_here"
 ```
 
 ### 4. Execute the Application
+
 ```
 streamlit run app.py
 ```
