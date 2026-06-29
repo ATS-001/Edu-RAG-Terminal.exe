@@ -46,14 +46,20 @@ cd Educational-RAG-App
 
 ### 2. Install System Dependencies
 Ensure you have Python installed, then run the pip installation wrapper:
-```pip install -r requirements.txt```
+```
+pip install -r requirements.txt
+```
 
 ### 3. Configure Local Environment Secrets
 Create a hidden file named .env in the root folder of your project to store local session variables securely:
-```GROQ_API_KEY = "your_actual_groq_api_key_here"```
+```
+GROQ_API_KEY = "your_actual_groq_api_key_here"
+```
 
 ### 4. Execute the Application
-```streamlit run app.py```
+```
+streamlit run app.py
+```
 
 ---
 
