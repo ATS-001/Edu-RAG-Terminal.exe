@@ -2,6 +2,7 @@ streamlit>=1.32.0
 langchain>=0.1.12
 langchain-community>=0.0.28
 langchain-openai>=0.0.8
+langchain-groq
 faiss-cpu
 pypdf
 langchain-text-splitters
